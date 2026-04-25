@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Profile</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>My Profile</h1>
+
+<img src="myphoto.jpg">
+
+<h3>Hi, I am Parth Deshmukh</h3>
+
+<p>I like coding and learning new things.</p>
+
+<div class="section">
+<h3>About</h3>
+<p>I enjoy computers and making simple projects.</p>
+</div>
+
+<div class="section">
+<h3>Hobbies</h3>
+<ul>
+<li>Coding</li>
+<li>Music</li>
+<li>Games</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>Skills</h3>
+<ul>
+<li>HTML</li>
+<li>JavaScript</li>
+<li>Math</li>
+<li>Table Tennis</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>Check This Out!</h3>
+
+<button onclick="showGoal()">My Future Goal</button>
+<button onclick="showMusic()">Music</button>
+<button onclick="showFunFact()">Fun Fact</button>
+
+<p id="msg">Click a button above!</p>
+
+<div id="hoverBox" onmouseover="hoverIn()" onmouseout="hoverOut()">
+Hover to see a message
+</div>
+
+</div>
+
+<div class="section">
+<h3>Contact</h3>
+<p>28pd0679@wwprsd.org</p>
+</div>
+
+</div>
+
+<script>
+function showGoal() {
+    document.getElementById("msg").innerHTML = "I want to study Computer Engineering and use AI to solve real-world problems.";
+}
+
+function showMusic() {
+    document.getElementById("msg").innerHTML = "I play keyboard and have completed 5 levels of Indian classical singing!";
+}
+
+function showFunFact() {
+    document.getElementById("msg").innerHTML = "I love dogs and cats and enjoy spending time with my family.";
+}
+
+function hoverIn() {
+    document.getElementById("hoverBox").innerHTML = "Fun fact: I enjoy learning how airplanes and space technology work!";
+}
+
+function hoverOut() {
+    document.getElementById("hoverBox").innerHTML = "Hover to see a message";
+}
+</script>
+
+</body>
+</html>
